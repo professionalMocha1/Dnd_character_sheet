@@ -1,0 +1,72 @@
+{
+    "1":[ 
+        {
+            "name": "Absorb Elements",
+            "cast" : "1 reaction",
+            "duration": "1 round",
+            "component" : ["S"],
+            "range" : "Self",
+            "concentration": false,
+            "class" : ["Artificer", "Druid", "Ranger", "Sorcerer", "Wizard"],
+            "description" : "The spell captures some of the incoming energy, lessening its effect on you and storing it for your next melee attack. You have resistance to the triggering damage type until the start of your next turn. Also, the first time you hit with a melee attack on your next turn, the target takes an extra 1d6 damage of the triggering type, and the spell ends. At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, the extra damage increases by 1d6 for each slot level above 1st."
+        },
+        {
+            "name": "Alarm",
+            "cast" : "1 minute",
+            "duration": "8 hours",
+            "component" : ["V", "S", "M"],
+            "range" : "30 feet",
+            "concentration": false,
+            "class" : ["Artificer", "Ranger", "Wizard"],
+            "description" : "You set an alarm against unwanted intrusion. Choose a door, a window, or an area within range that is no larger than a 20-foot cube. Until the spell ends, an alarm alerts you whenever a Tiny or larger creature touches or enters the warded area. When you cast the spell, you can designate creatures that won't set off the alarm. You also choose whether the alarm is mental or audible. A mental alarm alerts you with a ping in your mind if you are within 1 mile of the warded area. This ping awakens you if you are sleeping. An audible alarm produces the sound of a hand bell for 10 seconds within 60 feet."
+        },
+        {
+            "name": "Animal Friendship",
+            "cast" : "1 action",
+            "duration": "24 hours",
+            "component" : ["V", "S", "M"],
+            "range" : "30 feet",
+            "concentration": false,
+            "class" : ["Bard", "Druid", "Ranger"],
+            "description" : "This spell lets you convince a beast that you mean it no harm. Choose a beast that you can see within range. It must see and hear you. If the beast's Intelligence is 4 or higher, the spell fails. Otherwise, the beast must succeed on a Wisdom saving throw or be charmed by you for the spell's duration. If you or one of your companions harms the target, the spell ends. At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, you can affect one additional beast for each slot level above 1st."
+        },
+        {
+            "name": "Arms of Hadar",
+            "cast" : "1 action",
+            "duration": "Instantaneous",
+            "component" : ["V", "S"],
+            "range" : "Self (10-foot radius)",
+            "concentration": false,
+            "class" : ["Warlock"],
+            "description" : "You invoke the power of Hadar, the Dark Hunger. Tendrils of dark energy erupt from you and batter all creatures within 10 feet of you. Each creature in that area must make a Strength saving throw. On a failed save, a target takes 2d6 necrotic damage and can't take reactions until its next turn. On a successful save, the creature takes half damage, but suffers no other effect. At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d6 for each slot level above 1st."
+        },
+        {
+            "name": "Bane",
+            "cast" : "1 action",
+            "duration": "up to 1 minute",
+            "component" : ["V", "S"],
+            "range" : "30 feet",
+            "concentration": true,
+            "class" : ["Bard", "Cleric"],
+            "description" : "Up to three creatures of your choice that you can see within range must make Charisma saving throws. Whenever a target that fails this saving throw makes an attack roll or a saving throw before the spell ends, the target must roll a d4 and subtract the number rolled from the attack roll or saving throw. At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st."
+        },
+        {
+            "name": "Beast Bond",
+            "cast" : "1 action",
+            "duration": "up to 10 minute",
+            "component" : ["V", "S", "M"],
+            "range" : "Touch",
+            "concentration": true,
+            "class" : ["Druid", "Ranger"],
+            "description" :"You establish a telepathic link with one beast you touch that is friendly to you or charmed by you. The spell fails if the beast's Intelligence score is 4 or higher. Until the spell ends, the link is active while you and the beast are within line of sight of each other. Through the link, the beast can understand your telepathic messages to it, and it can telepathically communicate simple emotions and concepts back to you. While the link is active, the beast gains advantage on attack rolls against any creature within 5 feet of you that you can see."
+        }
+    ],
+    "2":{},
+    "3":{},
+    "4":{},
+    "5":{},
+    "6":{},
+    "7":{},
+    "8":{},
+    "9":{}
+}
